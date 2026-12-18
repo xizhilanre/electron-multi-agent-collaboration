@@ -1,0 +1,35 @@
+{
+  "name": "@multi-agent/session-mcp-server",
+  "version": "0.13.6",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xizhilanre/electron-multi-agent-collaboration.git",
+    "directory": "packages/session-mcp-server"
+  },
+  "bugs": {
+    "url": "https://github.com/xizhilanre/electron-multi-agent-collaboration/issues"
+  },
+  "homepage": "https://github.com/xizhilanre/electron-multi-agent-collaboration",
+  "maintainers": [
+    "xizhilanre"
+  ],
+  "description": "MCP server that provides session-scoped tools (SubmitPlan, config_validate, etc.) to Codex via stdio transport",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "bin": {
+    "session-mcp-server": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "bun build src/index.ts --outdir=dist --target=node --format=cjs",
+    "dev": "bun run src/index.ts"
+  },
+  "dependencies": {
+    "@multi-agent/session-tools-core": "workspace:*",
+    "@multi-agent/shared": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0"
+  }
+}

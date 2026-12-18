@@ -1,0 +1,36 @@
+{
+  "name": "@multi-agent/cli",
+  "version": "0.15.3",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xizhilanre/electron-multi-agent-collaboration.git",
+    "directory": "apps/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/xizhilanre/electron-multi-agent-collaboration/issues"
+  },
+  "homepage": "https://github.com/xizhilanre/electron-multi-agent-collaboration",
+  "maintainers": [
+    "xizhilanre"
+  ],
+  "description": "Terminal client for 多智能体协同通信平台 server",
+  "type": "module",
+  "main": "src/index.ts",
+  "bin": {
+    "craft-cli": "src/index.ts"
+  },
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test src/"
+  },
+  "dependencies": {
+    "@multi-agent/shared": "workspace:*",
+    "@multi-agent/server-core": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "@types/node": "^22.0.0",
+    "@types/bun": "^1.4.2"
+  }
+}
