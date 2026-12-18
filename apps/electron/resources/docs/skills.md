@@ -4,7 +4,7 @@ This guide explains how to create and configure skills in 多智能体协同通�
 
 > **CLI-first workflow (recommended):** Use `multi-agent skill ...` commands instead of editing `SKILL.md` files directly.
 > - `multi-agent skill --help`
-> - Canonical command reference: [craft-cli.md](./craft-cli.md)
+> - Canonical command reference: [multi-agent-cli.md](./multi-agent-cli.md)
 
 ## What Are Skills?
 

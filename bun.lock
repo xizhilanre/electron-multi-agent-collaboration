@@ -118,7 +118,7 @@
       "name": "@multi-agent/cli",
       "version": "0.15.3",
       "bin": {
-        "craft-cli": "src/index.ts",
+        "multi-agent-cli": "src/index.ts",
       },
       "dependencies": {
         "@multi-agent/server-core": "workspace:*",
@@ -285,7 +285,7 @@
       "name": "@multi-agent/server",
       "version": "0.15.3",
       "bin": {
-        "craft-server": "src/index.ts",
+        "multi-agent-server": "src/index.ts",
       },
       "dependencies": {
         "@multi-agent/core": "workspace:*",

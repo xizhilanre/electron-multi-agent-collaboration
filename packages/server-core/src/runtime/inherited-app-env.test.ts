@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'bun:test'
-import { join } from 'node:path'
+import { join, resolve } from 'node:path'
 import { isPathInside, resolveInheritedAppEnv, sourceCheckoutRoot } from './inherited-app-env'
 
 const own = '/work/MultiAgentsDev/sdk-uplift-release'
@@ -18,7 +18,7 @@ describe('resolveInheritedAppEnv', () => {
       PATH: `${app}/bin:/usr/bin`,
     }
     const result = resolveInheritedAppEnv(env, own, own)
-    expect(result.ignoredAppRoot).toBe(app)
+    expect(result.ignoredAppRoot).toBe(resolve(app))
     expect(result.appRootPath).toBe(own)
     expect(result.dropKeys.sort()).toEqual(['CRAFT_APP_ROOT', 'CRAFT_CLI_ENTRY', 'CRAFT_RESOURCES_BASE', 'CRAFT_UV'])
   })

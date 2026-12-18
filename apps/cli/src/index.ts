@@ -1,6 +1,6 @@
 #!/usr/bin/env bun
 /**
- * craft-cli — Terminal client for 多智能体协同通信平台 server.
+ * multi-agent-cli — Terminal client for 多智能体协同通信平台 server.
  *
  * Connects over WebSocket (ws:// or wss://) to a running 多智能体协同通信平台 server
  * and provides commands for listing resources, managing sessions, sending
@@ -1391,7 +1391,7 @@ export function getValidateSteps(): ValidateStep[] {
 mkdir -p "${skillDir}" && cat > "${skillDir}/SKILL.md" << 'SKILLEOF'
 ---
 name: "CLI Validate Skill"
-description: "Validation skill created by craft-cli"
+description: "Validation skill created by multi-agent-cli"
 requiredSources:
   - "${sourceSlug}"
 ---
@@ -1910,9 +1910,9 @@ export async function runValidation(
 // ---------------------------------------------------------------------------
 
 function printHelp(): void {
-  process.stdout.write(`craft-cli — Terminal client for 多智能体协同通信平台 server
+  process.stdout.write(`multi-agent-cli — Terminal client for 多智能体协同通信平台 server
 
-Usage: craft-cli [options] <command> [args...]
+Usage: multi-agent-cli [options] <command> [args...]
 
 Connection:
   --url <ws[s]://...>    Server URL (default: $CRAFT_SERVER_URL)
@@ -1955,21 +1955,21 @@ Commands:
                          --verbose, -v       Show server stderr output
 
 Examples:
-  craft-cli run "What files are in the current directory?"
-  craft-cli run --source craft-kb "Summarize today's daily note"
-  craft-cli run --workspace-dir .github/agents --source craft-public "Read the doc"
-  craft-cli run --provider openai --model gpt-4o "Summarize this repo"
-  OPENAI_API_KEY=sk-... craft-cli run --provider openai "Hello"
-  GOOGLE_API_KEY=... craft-cli run --provider google --model gemini-2.0-flash "Hello"
-  DEEPSEEK_API_KEY=sk-... craft-cli run --provider deepseek --model deepseek-flash "Hello"
-  echo "Analyze this code" | craft-cli run
-  craft-cli ping
-  craft-cli sessions
-  craft-cli send abc-123 "What files are in the current directory?"
-  echo "Summarize this" | craft-cli send abc-123
-  craft-cli --validate-server
-  craft-cli invoke system:homeDir
-  craft-cli --json workspaces | jq '.[].name'
+  multi-agent-cli run "What files are in the current directory?"
+  multi-agent-cli run --source craft-kb "Summarize today's daily note"
+  multi-agent-cli run --workspace-dir .github/agents --source craft-public "Read the doc"
+  multi-agent-cli run --provider openai --model gpt-4o "Summarize this repo"
+  OPENAI_API_KEY=sk-... multi-agent-cli run --provider openai "Hello"
+  GOOGLE_API_KEY=... multi-agent-cli run --provider google --model gemini-2.0-flash "Hello"
+  DEEPSEEK_API_KEY=sk-... multi-agent-cli run --provider deepseek --model deepseek-flash "Hello"
+  echo "Analyze this code" | multi-agent-cli run
+  multi-agent-cli ping
+  multi-agent-cli sessions
+  multi-agent-cli send abc-123 "What files are in the current directory?"
+  echo "Summarize this" | multi-agent-cli send abc-123
+  multi-agent-cli --validate-server
+  multi-agent-cli invoke system:homeDir
+  multi-agent-cli --json workspaces | jq '.[].name'
 `)
 }
 

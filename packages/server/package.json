@@ -13,7 +13,7 @@
   "type": "module",
   "main": "src/index.ts",
   "bin": {
-    "craft-server": "src/index.ts"
+    "multi-agent-server": "src/index.ts"
   },
   "files": [
     "src/"

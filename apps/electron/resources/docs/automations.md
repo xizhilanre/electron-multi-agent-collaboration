@@ -4,7 +4,7 @@ This guide explains how to configure automations in 多智能体协同通信平�
 
 > **CLI-first workflow (recommended):** Use `multi-agent automation ...` commands instead of editing JSON directly.
 > - `multi-agent automation --help`
-> - Canonical command reference: [craft-cli.md](./craft-cli.md)
+> - Canonical command reference: [multi-agent-cli.md](./multi-agent-cli.md)
 
 ## What Are Automations?
 

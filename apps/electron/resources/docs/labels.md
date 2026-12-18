@@ -4,7 +4,7 @@ Labels are additive tags that can be applied to sessions. Unlike statuses (which
 
 > **CLI-first workflow (recommended):** Use `multi-agent label ...` commands instead of editing JSON directly.
 > - `multi-agent label --help`
-> - Canonical command reference: [craft-cli.md](./craft-cli.md)
+> - Canonical command reference: [multi-agent-cli.md](./multi-agent-cli.md)
 
 ## Storage Locations
 

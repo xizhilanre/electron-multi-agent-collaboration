@@ -4,7 +4,7 @@ This guide explains how to configure custom permission rules for Explore mode.
 
 > **CLI-first workflow (recommended):** Use `multi-agent permission ...` commands instead of editing JSON directly.
 > - `multi-agent permission --help`
-> - Canonical command reference: [craft-cli.md](./craft-cli.md)
+> - Canonical command reference: [multi-agent-cli.md](./multi-agent-cli.md)
 
 ## Overview
 

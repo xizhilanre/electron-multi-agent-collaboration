@@ -17,7 +17,7 @@
   "type": "module",
   "main": "src/index.ts",
   "bin": {
-    "craft-cli": "src/index.ts"
+    "multi-agent-cli": "src/index.ts"
   },
   "scripts": {
     "start": "bun run src/index.ts",
