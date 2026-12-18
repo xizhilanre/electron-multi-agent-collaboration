@@ -58,10 +58,10 @@ async function pack() {
     fs.writeFileSync(file,Buffer.from(exe.generate()))
   }
   config.npmRebuild = false
-  config.portable = { requestExecutionLevel: "admin" }
-  config.win.artifactName = 'MultiAgent-Portable-Admin-${version}-${arch}.${ext}'
+  config.portable = { requestExecutionLevel: "user" }
+  config.win.artifactName = 'MultiAgent-Portable-${version}-${arch}.${ext}'
   await build({projectDir:stage, config, targets:Platform.WINDOWS.createTarget(['portable'],Arch.x64), publish:'never'})
-  const filename = 'MultiAgent-Portable-Admin-' + version + '-x64.exe'
+  const filename = 'MultiAgent-Portable-' + version + '-x64.exe'
   const built = path.join(config.directories.output,filename)
   if (fs.statSync(built).size < 50_000_000) throw new Error('Incomplete EXE')
   fs.mkdirSync(output, {recursive:true})

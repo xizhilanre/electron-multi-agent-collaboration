@@ -17,7 +17,7 @@ if errorlevel 1 (
   bun.exe scripts/build-windows.ts
 )
 if errorlevel 1 goto fail
-echo Done. Send only the MultiAgent-Portable-Admin EXE in apps\electron\release.
+echo Done. Send only the MultiAgent-Portable EXE in apps\electron\release.
 if not defined BUILD_NONINTERACTIVE start "" explorer.exe "%CD%\apps\electron\release"
 exit /b 0
 :fail
